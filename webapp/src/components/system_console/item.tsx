@@ -97,7 +97,7 @@ export const StyledInput = styled.input<{ as?: string }>`
 	border: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
 	box-shadow: 0px 1px 1px rgba(0, 0, 0, 0.075) inset;
 	height: 35px;
-	background: white;
+	background: var(--center-channel-bg, #fff);
 
 	font-size: 14px;
 	font-weight: 400;
@@ -109,7 +109,7 @@ export const StyledInput = styled.input<{ as?: string }>`
 	`}
 
 	&:focus {
-		border-color: $66afe9;
+		border-color: var(--button-bg, #66afe9);
 		box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(102, 175, 233, 0.75);
 		outline: 0;
 	}

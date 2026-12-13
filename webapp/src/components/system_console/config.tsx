@@ -30,9 +30,9 @@ const MessageContainer = styled.div`
 	flex-direction: row;
 	gap: 5px;
 	padding: 10px 12px;
-	background: white;
+	background: var(--center-channel-bg, #fff);
 	border-radius: 4px;
-	border: 1px solid rgba(63, 67, 80, 0.08);
+	border: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.08);
 `;
 
 const ConfigContainer = styled.div`

@@ -8,8 +8,8 @@ export const PanelContainer = styled.div`
 	display: flex;
 	flex-direction: column;
 	padding: 32px;
-	border: 1px solid #ccc;
-	background: white;
+	border: 1px solid rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.24);
+	background: var(--center-channel-bg, #fff);
 	border-radius: 4px;
 	box-shadow: 0px 2px 3px 0px rgba(0, 0, 0, 0.08);
 `;
@@ -27,7 +27,7 @@ const PanelTitle = styled.div`
 `;
 
 const PanelSubtitle = styled.div`
-	color: rgba(63, 67, 80, 0.72);
+	color: rgba(var(--center-channel-color-rgb, 63, 67, 80), 0.72);
 	font-size: 14px;
 	font-weight: 400;
 `;
